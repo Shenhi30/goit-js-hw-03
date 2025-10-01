@@ -1,7 +1,9 @@
 function makeArray(firstArray, secondArray, maxLength) {
-    
-
-
+    const oneArray = firstArray.concat(secondArray)
+    if (oneArray.length > maxLength) {
+        return oneArray.slice(0, maxLength)
+    }
+    return oneArray
 }
 
 
